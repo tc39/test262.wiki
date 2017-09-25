@@ -45,7 +45,7 @@
     - [x] attributes
     - [ ] constructor
     - [ ] toLocaleString (@thejoshwolfe)
-    - [x] toString (@cxielarko)
+    - [ ] toString (@cxielarko)
     - [x] valueOf (@thejoshwolfe)
 - [x] JSON.stringify
 - [x] Number constructor
