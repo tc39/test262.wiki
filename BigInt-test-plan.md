@@ -21,7 +21,7 @@
   - [ ] increment/decrement
   - [ ] typeof
   - [x] prefix +
-  - [ ] negation
+  - [ ] negation (@thejoshwolfe)
   - [ ] bitwise operators
   - [ ] shifts
   - arithmetic operators
