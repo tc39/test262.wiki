@@ -1,5 +1,5 @@
 - BigInt literals
-  - [x] invalid digits
+  - [x] invalid digits [[merged](https://github.com/tc39/test262/commit/37beb365245f82f3932e4ec6c3fb84490eba630b#diff-3327b43dd1d3947f3f1c0838ad3632d1), [merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01#diff-65028006947aed7fd7009705115078b1R405)]
 - Type conversion
   - [x] ToPrimitive [[merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01)]
   - [ ] ToBoolean [[PR](https://github.com/tc39/test262/pull/1241)]
