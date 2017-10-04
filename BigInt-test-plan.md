@@ -18,7 +18,7 @@
   - [ ] strictly equal [PR]
   - [ ] strictly not equal [PR]
 - Expressions
-  - [ ] increment/decrement (@thejoshwolfe)
+  - [ ] increment/decrement [[PR](https://github.com/tc39/test262/pull/1261)]
   - [ ] typeof
   - [x] prefix +
   - [ ] negation (@thejoshwolfe)
