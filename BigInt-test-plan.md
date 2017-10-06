@@ -16,8 +16,8 @@
   - [ ] typeof
   - [x] prefix +
   - [ ] negation (@thejoshwolfe)
-  - [ ] bitwise operators (@thejoshwolfe)
-  - [ ] shifts (@thejoshwolfe)
+  - [ ] bitwise operators `&`, `|`, `^`, `~` (@thejoshwolfe)
+  - [ ] shifts `<<`, `>>`, `>>>` (@thejoshwolfe)
   - arithmetic operators
     - [ ] addition
     - [ ] subtraction
