@@ -2,11 +2,11 @@
   - [x] invalid digits [[merged](https://github.com/tc39/test262/commit/37beb365245f82f3932e4ec6c3fb84490eba630b#diff-3327b43dd1d3947f3f1c0838ad3632d1), [merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01#diff-65028006947aed7fd7009705115078b1R405)]
 - Type conversion
   - [x] ToPrimitive [[merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01)]
-  - [x] ToBoolean [bigint ToBoolean [merged](https://github.com/tc39/test262/blob/master/test/language/expressions/logical-not/bigint.js), more testing [PR](https://github.com/tc39/test262/pull/1241) (rejected)]
+  - [x] ToBoolean [[merged](https://github.com/tc39/test262/blob/master/test/language/expressions/logical-not/bigint.js), more testing [PR](https://github.com/tc39/test262/pull/1241) (rejected)]
   - [x] ToNumber [[merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01)]
   - [x] ToString [[merged](https://github.com/tc39/test262/commit/f83adad4bd1e2005401fb7791fa86f8cf749908e)]
   - [x] ToObject [[merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01)]
-  - [ ] ToNumeric [some testing [merged](https://github.com/tc39/test262/commit/37beb365245f82f3932e4ec6c3fb84490eba630b#diff-3b50cc3991f4c891b90554b59baf74ed), more through testing [PR](https://github.com/tc39/test262/pull/1243) (rejected)]
+  - [ ] ToNumeric [some testing [merged](https://github.com/tc39/test262/commit/37beb365245f82f3932e4ec6c3fb84490eba630b#diff-3b50cc3991f4c891b90554b59baf74ed), more testing [PR](https://github.com/tc39/test262/pull/1243) (rejected)]
   - [x] RequireObjectCoercible [[merged](https://github.com/tc39/test262/commit/37beb365245f82f3932e4ec6c3fb84490eba630b#diff-aec5f632da934e2410ac460a3cf5a7b7)]
 - Testing/comparison
   - [x] relational comparison `<`, `<=`, `>`, `>=` [[merged](https://github.com/tc39/test262/blob/master/test/language/expressions/less-than/bigint-and-number.js), [merged](https://github.com/tc39/test262/commit/aca48e4dfd2ce97eff7c56baed93bba54b553fec), could also use bigint-and-string tests]
