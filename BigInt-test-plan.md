@@ -18,7 +18,8 @@
   - [x] negation [[merged](https://github.com/tc39/test262/commit/0b5c39cf91c8de8e66429a354e66f0636b2c9338)]
   - [ ] bitwise operators `&`, `|`, `^`, `~` (@thejoshwolfe)
   - [ ] shifts `<<`, `>>`, `>>>` (@thejoshwolfe)
-  - arithmetic operators
+  - [ ] arithmetic operator type errors [[PR](https://github.com/tc39/test262/pull/1282)]
+  - arithmetic operators [[PR](https://github.com/tc39/test262/pull/1283)]
     - [ ] addition
     - [ ] subtraction
     - [ ] multiplication
