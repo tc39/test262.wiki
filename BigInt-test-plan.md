@@ -51,4 +51,7 @@
   - [ ] DataView.prototype.setBigInt64 [[branch](https://github.com/cxielarko/test262/tree/setbigint64) not yet submitted as PR]
   - [ ] DataView.prototype.setBigUint64 (@cxielarko)
 - [x] feature declaration (@thejoshwolfe)
-- [ ] Recent spec changes (@cxielarko) [[PR](https://github.com/tc39/test262/pull/1281), [merged](https://github.com/tc39/test262/commit/184a37f011e452da8b9e901a99ad958bdfc3daf9)]
+- Recent spec changes
+  - [x] JSON [[merged](https://github.com/tc39/test262/commit/184a37f011e452da8b9e901a99ad958bdfc3daf9)]
+  - [ ] boolean equality [[PR](https://github.com/tc39/test262/pull/1281)]
+  - [ ] atomic operations
