@@ -53,5 +53,5 @@
 - [x] feature declaration (@thejoshwolfe)
 - Recent spec changes
   - [x] JSON [[merged](https://github.com/tc39/test262/commit/184a37f011e452da8b9e901a99ad958bdfc3daf9)]
-  - [ ] boolean equality [[PR](https://github.com/tc39/test262/pull/1281)]
+  - [x] boolean equality [[merged](https://github.com/tc39/test262/commit/772fb79fd765673e06c37bd9b710d2337d6b08bf)]
   - [ ] atomic operations
