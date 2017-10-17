@@ -32,9 +32,10 @@
   - [ ] parseInt [[PR](https://github.com/tc39/test262/pull/1208)]
   - [x] asUintN [[merged](https://github.com/tc39/test262/commit/dafde72971845dc6f2da7549f0688ff2d2fe3d01)]
   - [x] asIntN [[merged](https://github.com/tc39/test262/commit/443b15e43e8c497b2edcf8c064b11fd7c1ad67fc)]
+  - [x] attributes [[merged](https://github.com/tc39/test262/commit/339222b445b52391dd37adab2dfd47aac9ebf7b3)]
   - prototype
     - [x] attributes
-    - [ ] constructor [[PR](https://github.com/tc39/test262/pull/1279)]
+    - [x] constructor [[merged](https://github.com/tc39/test262/commit/339222b445b52391dd37adab2dfd47aac9ebf7b3)]
     - [ ] toLocaleString (@thejoshwolfe)
       - [ ] [thisBigIntValue](https://github.com/tc39/test262/pull/1256#issuecomment-336237802)
     - [ ] toString [[merged](https://github.com/tc39/test262/commit/56e02611d4388e0b7b6461ac4233944fc7b84cb4), [missing coverage](https://github.com/tc39/test262/issues/1275)]
